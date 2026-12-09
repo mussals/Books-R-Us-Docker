@@ -1,0 +1,6 @@
+[submodule "musesimplebookservice"]
+	path = musesimplebookservice
+	url = https://github.com/mussals/musesimplebookservice.git
+[submodule "book-catalog-frontend"]
+	path = book-catalog-frontend
+	url = https://github.com/mussals/book-catalog-frontend.git
